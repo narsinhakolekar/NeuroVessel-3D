@@ -1,0 +1,26 @@
+{
+  "epochs_recorded": 30,
+  "best_validation_epoch": 29,
+  "best_validation_mean_foreground_patch_dice": 0.8108644421432855,
+  "best_validation_PA_patch_dice": 0.8062834649708623,
+  "best_validation_PV_patch_dice": 0.8154454193157086,
+  "epoch_30_train_loss": 0.2460557234960703,
+  "epoch_30_val_loss": 0.1968835205412828,
+  "learning_rate_values": [
+    0.0002
+  ],
+  "validation_metric_scope": "Deterministic PA-centred and PV-centred patches; not full-volume Dice",
+  "3d_example_mask": "1.3.6.1.4.1.14519.5.2.1.6279.6001.114914167428485563471327801935_pred_multiclass.nii.gz",
+  "3d_example_shape_voxels": [
+    300,
+    300,
+    286
+  ],
+  "3d_example_label_voxel_counts": {
+    "0": 25375748,
+    "1": 173646,
+    "2": 190606
+  },
+  "3d_mesh_downsampling_factor": 2,
+  "3d_mesh_coordinate_units": "voxel coordinates; NIfTI affine is axis-aligned 1 mm according to header"
+}
